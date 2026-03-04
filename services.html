@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الخدمات - LOVING HOMES · فندق الكلاب الفاخر</title>
+  <meta name="description" content="خدمات فندق الكلاب LOVING HOMES في هونج كونج">
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="loader">
+    <div class="loader-content">
+      <i class="fas fa-dog"></i>
+      <p>جاري التحميل...</p>
+    </div>
+  </div>
+
+  <button class="scroll-top" aria-label="العودة للأعلى">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <div class="container">
+    <!-- Header -->
+    <header class="header">
+      <button class="mobile-menu-btn" aria-label="فتح القائمة">
+        <i class="fas fa-bars"></i>
+      </button>
+      <button class="theme-toggle" id="themeToggle" aria-label="تبديل الوضع الداكن/الفاتح">
+        <i class="fas fa-moon"></i>
+      </button>
+      
+      <div class="logo-area">
+        <a href="index.html" class="logo-placeholder" style="text-decoration: none;">
+          <i class="fas fa-dog"></i>
+          <span>LOVING HOMES</span>
+        </a>
+        <div class="logo-bath">
+          <img src="images/logo.png" alt="شعار LOVING HOMES" class="logo-img">
+        </div>
+      </div>
+      
+      <div class="main-title">
+        <h1><a href="index.html" style="text-decoration: none; color: inherit;">LOVING HOMES</a></h1>
+      </div>
+      
+      <nav class="navbar">
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="services.html">الخدمات</a></li>
+          <li><a href="packages.html">الباقات</a></li>
+          <li><a href="contact.html">اتصل بنا</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Services Main -->
+    <section class="facilities reveal" id="services">
+      <h2 class="section-title"><i class="fas fa-concierge-bell"></i> خدماتنا الفاخرة</h2>
+      <div class="facility-grid">
+        <div class="facility-card">
+          <i class="fas fa-cut"></i>
+          <h3>صالة الحلاقة والمنتجع</h3>
+          <p>خدمات حلاقة احترافية بأنواعها، مساج استرخائي، عناية فاخرة للكلاب باستخدام أفضل المنتجات.</p>
+          <ul class="service-details">
+            <li><i class="fas fa-check"></i> حلاقة وتصفيف</li>
+            <li><i class="fas fa-check"></i> مساج استرخائي</li>
+            <li><i class="fas fa-check"></i> عناية بالأظافر</li>
+            <li><i class="fas fa-check"></i> حمامات علاجية</li>
+          </ul>
+        </div>
+        <div class="facility-card">
+          <i class="fas fa-temperature-high"></i>
+          <h3>غرف VIP فاخرة</h3>
+          <p>غرف مجهزة بالكامل مع تدفئة أرضية وتكييف، تلفزيون، وكاميرات مراقبة لمتابعة كلبك.</p>
+          <ul class="service-details">
+            <li><i class="fas fa-check"></i> تدفئة أرضية</li>
+            <li><i class="fas fa-check"></i> تكييف مركزي</li>
+            <li><i class="fas fa-check"></i> تلفزيون</li>
+            <li><i class="fas fa-check"></i> كاميرات مراقبة</li>
+          </ul>
+        </div>
+        <div class="facility-card">
+          <i class="fas fa-shuttle-van"></i>
+          <h3>خدمة التوصيل</h3>
+          <p>سيارات مجهزة بالكامل ومكيفة لنقل الكلاب من وإلى الفندق مع سائقين مدربين.</p>
+          <ul class="service-details">
+            <li><i class="fas fa-check"></i> سيارات مكيفة</li>
+            <li><i class="fas fa-check"></i> سائقين مدربين</li>
+            <li><i class="fas fa-check"></i> أقفاص آمنة</li>
+            <li><i class="fas fa-check"></i> تغطية 24 ساعة</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Extra Features -->
+    <div class="extra-features reveal">
+      <span class="extra-feature"><i class="fas fa-video"></i> مراقبة 24/7</span>
+      <span class="extra-feature"><i class="fas fa-hiking"></i> التمشية في الغابات</span>
+      <span class="extra-feature"><i class="fas fa-lawn"></i> مساحة عشب خاصة</span>
+      <span class="extra-feature"><i class="fas fa-warehouse"></i> حظيرة لعب داخلية</span>
+      <span class="extra-feature"><i class="fas fa-tree"></i> مراعي خارجية آمنة</span>
+      <span class="extra-feature"><i class="fas fa-stethoscope"></i> بيطري 24 ساعة</span>
+    </div>
+
+    <!-- Detailed Services -->
+    <div class="services-showcase reveal">
+      <h2 class="section-title"><i class="fas fa-info-circle"></i> تفاصيل الخدمات</h2>
+      
+      <div class="service-block">
+<div class="service-image" onclick="openLightbox(0)">
+          <img src="images/spa.jpg" alt="صالة الحلاقة">
+        </div>
+        <div class="service-info">
+          <h3><i class="fas fa-cut"></i> صالة الحلاقة والمنتجع</h3>
+          <p>نقدم خدمات حلاقة وتجميل شاملة للكلاب باستخدام أحدث المعدات وأفضل المنتجات الطبيعية الآمنة. يشمل ذلك:</p>
+          <ul>
+            <li><i class="fas fa-check-circle"></i> حلاقة وتصفيف حسب السلالة</li>
+            <li><i class="fas fa-check-circle"></i> مساج استرخائي لمدة 30 دقيقة</li>
+            <li><i class="fas fa-check-circle"></i> عناية بالأظافر وتنظيف الأذن</li>
+            <li><i class="fas fa-check-circle"></i> حمامات علاجية بالزيوت الطبيعية</li>
+            <li><i class="fas fa-check-circle"></i> علاجات للبشرة والفرو</li>
+          </ul>
+          <p class="service-note">يتم تنفيذ جميع الخدمات تحت إشراف خبراء تجميل معتمدين.</p>
+        </div>
+      </div>
+      
+      <div class="service-block reverse">
+<div class="service-image" onclick="openLightbox(1)">
+          <img src="images/vip-room.jpg" alt="غرف VIP">
+        </div>
+        <div class="service-info">
+          <h3><i class="fas fa-bed"></i> غرف VIP فاخرة</h3>
+          <p>غرف مريحة وآمنة مصممة خصيصاً لراحة كلبك:</p>
+          <ul>
+            <li><i class="fas fa-check-circle"></i> تدفئة أرضية وتكييف مركزي</li>
+            <li><i class="fas fa-check-circle"></i> تلفزيون بشاشة مسطحة</li>
+            <li><i class="fas fa-check-circle"></i> كاميرات مراقبة لمتابعة كلبك 24/7</li>
+            <li><i class="fas fa-check-circle"></i> أسرّة مريحة ومفارش فاخرة</li>
+            <li><i class="fas fa-check-circle"></i> إضاءة طبيعية ومناظر خلابة</li>
+          </ul>
+          <p class="service-note">جميع الغرف مجهزة بأنظمة إنذار وإطفاء حريق أوتوماتيكية.</p>
+        </div>
+      </div>
+      
+      <div class="service-block">
+        <div class="service-image" onclick="openLightbox(2)">
+<img src="images/forest-walk.jpg" alt="المراعي والغابات">
+        </div>
+        <div class="service-info">
+          <h3><i class="fas fa-tree"></i> المراعي والغابات</h3>
+          <p>مساحات خارجية واسعة وآمنة لممارسة النشاط واللعب:</p>
+          <ul>
+            <li><i class="fas fa-check-circle"></i> مراعي خارجية مسيجة بالكامل</li>
+            <li><i class="fas fa-check-circle"></i> مسارات للمشي في الغابات</li>
+            <li><i class="fas fa-check-circle"></i> ألعاب تفاعلية وحواجز للقفز</li>
+            <li><i class="fas fa-check-circle"></i> برك سباحة ضحلة</li>
+            <li><i class="fas fa-check-circle"></i> مراقبة مستمرة من قبل مدربين</li>
+          </ul>
+          <p class="service-note">جميع المناطق الخارجية آمنة ومحاطة بأسوار عالية.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Services Table -->
+    <div class="services-table reveal">
+      <h2 class="section-title"><i class="fas fa-table"></i> مقارنة الخدمات</h2>
+      
+      <table class="comparison-table">
+        <thead>
+          <tr>
+            <th>الخدمة</th>
+            <th>الوصف</th>
+            <th>المدة</th>
+            <th>السعر</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><i class="fas fa-cut"></i> حلاقة كاملة</td>
+            <td>حلاقة وتصفيف كامل مع حمام</td>
+            <td>60-90 دقيقة</td>
+            <td>300 HK$</td>
+          </tr>
+          <tr>
+            <td><i class="fas fa-spa"></i> مساج استرخائي</td>
+            <td>جلسة مساج كاملة مع زيوت طبيعية</td>
+            <td>30 دقيقة</td>
+            <td>150 HK$</td>
+          </tr>
+          <tr>
+            <td><i class="fas fa-bed"></i> غرفة VIP</td>
+            <td>إقامة فاخرة لليلة واحدة</td>
+            <td>24 ساعة</td>
+            <td>600 HK$</td>
+          </tr>
+          <tr>
+            <td><i class="fas fa-hiking"></i> تمشية في الغابة</td>
+            <td>جولة مشي مرافقة مع مدرب</td>
+            <td>45 دقيقة</td>
+            <td>120 HK$</td>
+          </tr>
+          <tr>
+            <td><i class="fas fa-stethoscope"></i> فحص بيطري</td>
+            <td>فحص شامل من قبل طبيب بيطري</td>
+            <td>30 دقيقة</td>
+            <td>200 HK$</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- CTA -->
+    <div class="custom-needs-btn reveal">
+      <a href="contact.html" class="btn-custom">
+        <i class="fas fa-phone-alt"></i> احجز الآن
+      </a>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3><i class="fas fa-dog"></i> LOVING HOMES</h3>
+          <p>فندق الكلاب الفاخر في هونج كونج، نقدم أفضل رعاية لأحبائك.</p>
+          <div class="social-links">
+            <a href="#" aria-label="فيسبوك"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="تويتر"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="انستغرام"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="يوتيوب"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-section">
+          <h4><i class="fas fa-link"></i> روابط سريعة</h4>
+          <ul>
+            <li><a href="index.html"><i class="fas fa-chevron-left"></i> الرئيسية</a></li>
+            <li><a href="services.html"><i class="fas fa-chevron-left"></i> الخدمات</a></li>
+            <li><a href="packages.html"><i class="fas fa-chevron-left"></i> الباقات</a></li>
+            <li><a href="contact.html"><i class="fas fa-chevron-left"></i> اتصل بنا</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h4><i class="fas fa-phone-alt"></i> معلومات الاتصال</h4>
+          <p><i class="fas fa-map-marker-alt"></i> هونج كونج — حي الغابات</p>
+          <p><i class="fas fa-clock"></i> 24 ساعة طوال أيام الأسبوع</p>
+          <p><i class="fas fa-phone"></i> +852 9876 5432</p>
+          <p><i class="fas fa-envelope"></i> info@lovinghomes.hk</p>
+        </div>
+        
+      
+      <div class="footer-bottom">
+        <p>جميع الحقوق محفوظة © 2026 LOVING HOMES | تصميم وتطوير بواسطة فريق LOVING HOMES</p>
+      </div>
+    </footer>
+
+    <div class="attribution">
+      <p><i class="fas fa-universal-access"></i> واجهة متاحة · تباين عالٍ · تصميم متجاوب</p>
+      <p><i class="fas fa-map-pin"></i> هونج كونج — حي الغابات · 24 ساعة: +852 9876 5432</p>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+    <img class="lightbox-content" id="lightbox-img">
+    <div class="lightbox-caption" id="lightbox-caption"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
